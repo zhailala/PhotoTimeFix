@@ -1,0 +1,16 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs & local tools
+*.log
+exiftool.exe
+exiftool(-k).exe
+exiftool_files/
+
+# Editor & OS metadata
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
